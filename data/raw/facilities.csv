@@ -1,0 +1,13 @@
+facility_id,facility_name,area,facility_type
+F01,North Community Center,North,Community Center
+F02,North Sports Complex,North,Sports Complex
+F03,North Aquatic Center,North,Aquatic Center
+F04,South Community Center,South,Community Center
+F05,South Sports Complex,South,Sports Complex
+F06,South Aquatic Center,South,Aquatic Center
+F07,East Community Center,East,Community Center
+F08,East Sports Complex,East,Sports Complex
+F09,East Aquatic Center,East,Aquatic Center
+F10,West Community Center,West,Community Center
+F11,West Sports Complex,West,Sports Complex
+F12,West Aquatic Center,West,Aquatic Center

@@ -1,0 +1,41 @@
+program_id,program_name,program_category,program_fee,capacity
+PR001,Soccer,Sports,75,15
+PR002,Basketball,Sports,60,25
+PR003,Volleyball,Sports,60,25
+PR004,Tennis,Sports,15,30
+PR005,Baseball,Sports,45,25
+PR006,Softball,Sports,25,20
+PR007,Flag Football,Sports,35,20
+PR008,Track,Sports,15,20
+PR009,Yoga,Fitness,0,40
+PR010,Pilates,Fitness,15,15
+PR011,Zumba,Fitness,15,40
+PR012,Strength Training,Fitness,35,20
+PR013,Walking Club,Fitness,25,15
+PR014,Aerobics,Fitness,25,20
+PR015,Dance Fitness,Fitness,60,15
+PR016,Stretching,Fitness,25,30
+PR017,Painting,Arts,60,25
+PR018,Ceramics,Arts,15,20
+PR019,Photography,Arts,15,30
+PR020,Drawing,Arts,25,30
+PR021,Theater,Arts,45,40
+PR022,Music,Arts,25,40
+PR023,Crafts,Arts,25,30
+PR024,Creative Writing,Arts,45,40
+PR025,Coding,Education,35,30
+PR026,Robotics,Education,25,25
+PR027,Spanish,Education,35,30
+PR028,Science Club,Education,45,15
+PR029,Chess,Education,60,30
+PR030,Gardening,Education,0,40
+PR031,Cooking,Education,45,15
+PR032,Homework Club,Education,35,40
+PR033,Beginner Swim,Aquatics,15,40
+PR034,Intermediate Swim,Aquatics,25,20
+PR035,Advanced Swim,Aquatics,25,25
+PR036,Water Aerobics,Aquatics,45,40
+PR037,Family Swim,Aquatics,15,40
+PR038,Swim Team,Aquatics,35,15
+PR039,Water Safety,Aquatics,75,20
+PR040,Adult Swim,Aquatics,45,30
